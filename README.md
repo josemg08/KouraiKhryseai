@@ -24,18 +24,18 @@ KouraiKhryseai (from Ancient Greek: κοῦραι χρύσειαι, "golden maid
 Add the dependency to your `build.gradle` or `build.gradle.kts`:
 
 ```groovy
-implementation 'io.github.josemg08:kouraikhryseai:1.0.3'
+implementation 'io.github.josemg08:kouraikhryseai:1.0.4'
 ```
 
 ```kotlin
-implementation("io.github.josemg08:kouraikhryseai:1.0.3")
+implementation("io.github.josemg08:kouraikhryseai:1.0.4")
 ```
 
 Or in Version Catalog (`gradle/libs.versions.toml`):
 
 ```toml
 [versions]
-kouraikhryseai = "1.0.3"
+kouraikhryseai = "1.0.4"
 
 [libraries]
 kouraikhryseai = { group = "io.github.josemg08", name = "kouraikhryseai", version.ref = "kouraikhryseai" }
@@ -77,7 +77,7 @@ class MainActivity : ComponentActivity() {
                 KTokens.extendedColors.success
                 KTokens.extendedColors.warning
 
-                // Adaptable dimensions (scales automatically based on screen width)
+                // Adaptable dimensions (scales automatically based on the smallest screen width)
                 KTokens.dimensions.spacing.spacing16
                 KTokens.dimensions.goldenRatio.goldenRatio21
                 KTokens.dimensions.plasticSize.plastic86

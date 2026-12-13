@@ -13,6 +13,8 @@ fun KTheme(
 )
 ```
 
+`dynamicColor` currently has no effect: dynamic color is not implemented. The parameter is kept for compatibility.
+
 ## KTokens
 
 Accessor object for all theme tokens. Use inside a `KTheme` block.
@@ -44,7 +46,7 @@ KTokens.extendedColors.brand
 
 ### dimensions
 
-Adaptable `KDimensions` that scale automatically based on screen width.
+Adaptable `KDimensions` that scale automatically based on the smallest screen width.
 
 ```kotlin
 // Spacing (8dp grid)
@@ -70,7 +72,7 @@ KTokens.dimensions.accessibilityDimensions.minTouchTarget
 
 ### typography
 
-Adaptable `Typography` that scales font sizes based on screen width.
+Adaptable `Typography` that scales font sizes based on the smallest screen width.
 
 ```kotlin
 KTokens.typography.displayLarge

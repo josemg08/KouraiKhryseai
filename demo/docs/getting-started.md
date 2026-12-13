@@ -7,20 +7,20 @@ Add the dependency to your `build.gradle` or `build.gradle.kts`:
 === "Groovy"
 
     ```groovy
-    implementation 'io.github.josemg08:kouraikhryseai:1.0.3'
+    implementation 'io.github.josemg08:kouraikhryseai:1.0.4'
     ```
 
 === "Kotlin DSL"
 
     ```kotlin
-    implementation("io.github.josemg08:kouraikhryseai:1.0.3")
+    implementation("io.github.josemg08:kouraikhryseai:1.0.4")
     ```
 
 === "Version Catalog"
 
     ```toml
     [versions]
-    kouraikhryseai = "1.0.3"
+    kouraikhryseai = "1.0.4"
 
     [libraries]
     kouraikhryseai = { group = "io.github.josemg08", name = "kouraikhryseai", version.ref = "kouraikhryseai" }
@@ -93,4 +93,4 @@ KThemeConfigHolder.init(
 )
 ```
 
-The font automatically uses the correct dimensions for scaling according to screen width.
+The font automatically uses the correct dimensions for scaling according to the smallest screen width.
