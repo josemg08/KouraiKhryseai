@@ -23,7 +23,8 @@ val LocalExtendedColors = staticCompositionLocalOf<ExtendedColorScheme> {
  * Wraps the [MaterialTheme] and provides additional tokens like [ExtendedColorScheme] and adaptable dimensions.
  *
  * @param darkTheme Whether the theme should use dark colors. Defaults to [isSystemInDarkTheme].
- * @param dynamicColor Whether to use dynamic color (Android 12+).
+ * @param dynamicColor Currently has no effect: dynamic color is not implemented.
+ * Kept for compatibility.
  * @param content The composable content to be themed.
  *
  * Example usage:
@@ -94,28 +95,28 @@ object KTokens {
 
     /**
      * Accessor for adaptable [KDimensions].
-     * Dimensions are automatically scaled based on the screen width to provide a consistent UI across devices.
+     * Dimensions are automatically scaled based on the smallest screen width to provide a consistent UI across devices.
      */
     val dimensions: KDimensions
         @Composable get() {
             val configuration = LocalConfiguration.current
-            val screenWidthDp = configuration.screenWidthDp
+            val smallestWidthDp = configuration.smallestScreenWidthDp
 
             return AdaptableDimens(
-                delta = SWOptimizationConstants.getDeltaForScreenWidth(screenWidthDp)
+                delta = SWOptimizationConstants.getDeltaForScreenWidth(smallestWidthDp)
             )
         }
 
     /**
      * Accessor for adaptable [Typography].
-     * Typography scales its font sizes based on screen width using a delta factor.
+     * Typography scales its font sizes based on the smallest screen width using a delta factor.
      */
     val typography: Typography
         @Composable get() {
             val configuration = LocalConfiguration.current
-            val screenWidthDp = configuration.screenWidthDp
+            val smallestWidthDp = configuration.smallestScreenWidthDp
 
-            val delta = SWOptimizationConstants.getDeltaForScreenWidth(screenWidthDp)
+            val delta = SWOptimizationConstants.getDeltaForScreenWidth(smallestWidthDp)
             val config = KThemeConfigHolder.config
 
             return createAdaptableTypography(

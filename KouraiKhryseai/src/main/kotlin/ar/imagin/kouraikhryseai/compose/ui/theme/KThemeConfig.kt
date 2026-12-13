@@ -47,7 +47,7 @@ data class KColorConfig(
             )
         }
 
-        if (darkExtendedColorScheme == null && lightExtendedColorScheme == null) {
+        if (darkExtendedColorScheme == null) {
             darkExtendedColorScheme = getDefaultDarkExtendedColors()
         }
 
